@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katyayani Coaching Classes — Gadchiroli</title>
+<!-- ============================================================
+  DEMO WEBSITE: Katyayani Coaching Classes (KCC), Gadchiroli
+  Ye sample hai. Asal me client ke courses, fees, timing,
+  address aur phone number yahan lagega:
+  1) Coaching ka naam -> "Katyayani Coaching Classes"
+  2) Phone number      -> "919999999999" ki jagah asal number
+  3) Courses/fees      -> Courses wale hisse me
+============================================================ -->
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f2f5fb; color: #16233d; padding-bottom: 84px; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 16px; }
+
+  .hero { background: linear-gradient(160deg, #1d3a6e, #12284b 65%, #0c1d38); color: #eef3ff; text-align: center; padding: 34px 16px 30px; }
+  .logo { width: 72px; height: 72px; margin: 0 auto 12px; border-radius: 50%; background: #f59e0b; display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: 800; color: #12284b; }
+  .badge { display: inline-block; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.3); padding: 5px 12px; border-radius: 999px; font-size: 13px; margin-bottom: 12px; }
+  .hero h1 { font-size: 28px; line-height: 1.25; margin-bottom: 10px; }
+  .hero p { color: #c3d2ee; font-size: 16px; line-height: 1.5; margin-bottom: 20px; }
+  .btn { display: inline-block; padding: 13px 22px; border-radius: 999px; font-weight: 700; font-size: 16px; text-decoration: none; border: none; cursor: pointer; }
+  .btn-green { background: #22a35a; color: #fff; }
+  .btn-line { background: transparent; color: #eef3ff; border: 2px solid #f59e0b; }
+  .hero .btns { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+
+  h2 { font-size: 22px; margin: 28px 0 6px; }
+  .sub { color: #67799c; font-size: 14px; margin-bottom: 14px; }
+
+  .courses { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .card { background: #fff; border-radius: 16px; padding: 16px 14px; box-shadow: 0 2px 10px rgba(18,40,75,.08); }
+  .card .tag { display: inline-block; background: #dce8ff; color: #1d3a6e; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; margin-bottom: 8px; }
+  .card h3 { font-size: 17px; margin-bottom: 4px; }
+  .card p { color: #67799c; font-size: 13px; margin-bottom: 10px; line-height: 1.4; }
+  .row { display: flex; align-items: center; justify-content: space-between; }
+  .fee { font-weight: 700; font-size: 14px; color: #12284b; }
+  .enq-btn { background: #22a35a; color: #fff; border: none; border-radius: 999px; padding: 8px 14px; font-weight: 700; font-size: 14px; cursor: pointer; }
+
+  .feat { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .feat div { background: #fff; border-radius: 16px; padding: 16px; box-shadow: 0 2px 10px rgba(18,40,75,.08); }
+  .feat b { display: block; margin-bottom: 4px; }
+  .feat span { color: #67799c; font-size: 13px; line-height: 1.4; }
+
+  .photos { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+  .photo { border-radius: 16px; height: 92px; display: flex; align-items: flex-end; padding: 10px; color: #fff; font-weight: 700; font-size: 14px; }
+  .p1 { background: linear-gradient(150deg, #2b55a3, #17325f); }
+  .p2 { background: linear-gradient(150deg, #f59e0b, #c96a00); }
+  .p3 { background: linear-gradient(150deg, #3d6bc2, #1d3a6e); }
+
+  .info { background: #12284b; color: #c3d2ee; border-radius: 16px; padding: 18px; line-height: 1.7; font-size: 15px; }
+  .info b { color: #fff; }
+
+  footer { text-align: center; color: #67799c; font-size: 13px; padding: 24px 0 6px; line-height: 1.6; }
+
+  .bottom-bar { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid #d9e3f5; padding: 10px 14px; display: flex; gap: 10px; }
+  .bottom-bar a { flex: 1; text-align: center; padding: 13px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 16px; }
+  .call-btn { background: #f2f5fb; color: #12284b; border: 2px solid #12284b; }
+  .wa-btn { background: #22a35a; color: #fff; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="logo">KCC</div>
+  <div class="badge">MHT-CET | JEE | NEET | NDA | 11th-12th Board</div>
+  <h1>Katyayani Coaching Classes</h1>
+  <p>Gadchiroli me exam ki sahi taiyari.<br>Course chuno, seedha WhatsApp par admission ki jaankari lo.</p>
+  <div class="btns">
+    <a class="btn btn-green" href="https://wa.me/919999999999?text=Namaste!%20Mujhe%20admission%20ke%20baare%20me%20jaankari%20chahiye." target="_blank">WhatsApp Enquiry</a>
+    <a class="btn btn-line" href="#courses">Courses Dekho</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <h2 id="courses">Hamare Courses</h2>
+  <p class="sub">Course par enquiry dabao — WhatsApp par message chala jayega.</p>
+
+  <div class="courses">
+    <div class="card">
+      <span class="tag">ENTRANCE EXAM</span>
+      <h3>MHT-CET</h3>
+      <p>Maharashtra engineering entrance ki taiyari</p>
+      <div class="row"><span class="fee">Fees: enquiry karein</span><button class="enq-btn" onclick="enquire('MHT-CET')">Enquiry</button></div>
+    </div>
+    <div class="card">
+      <span class="tag">ENTRANCE EXAM</span>
+      <h3>JEE</h3>
+      <p>Engineering ke liye national entrance ki taiyari</p>
+      <div class="row"><span class="fee">Fees: enquiry karein</span><button class="enq-btn" onclick="enquire('JEE')">Enquiry</button></div>
+    </div>
+    <div class="card">
+      <span class="tag">MEDICAL</span>
+      <h3>NEET</h3>
+      <p>Medical entrance ki taiyari</p>
+      <div class="row"><span class="fee">Fees: enquiry karein</span><button class="enq-btn" onclick="enquire('NEET')">Enquiry</button></div>
+    </div>
+    <div class="card">
+      <span class="tag">DEFENCE</span>
+      <h3>NDA</h3>
+      <p>Defence academy entrance ki taiyari</p>
+      <div class="row"><span class="fee">Fees: enquiry karein</span><button class="enq-btn" onclick="enquire('NDA')">Enquiry</button></div>
+    </div>
+    <div class="card">
+      <span class="tag">BOARD</span>
+      <h3>11th-12th Board</h3>
+      <p>Board exam ki taiyari aur guidance</p>
+      <div class="row"><span class="fee">Fees: enquiry karein</span><button class="enq-btn" onclick="enquire('11th-12th Board')">Enquiry</button></div>
+    </div>
+    <div class="card">
+      <span class="tag">GUIDANCE</span>
+      <h3>Padhai ka Plan</h3>
+      <p>Kis course me jaana hai, uske liye sahi guidance</p>
+      <div class="row"><span class="fee">Muft salah</span><button class="enq-btn" onclick="enquire('Course Guidance')">Enquiry</button></div>
+    </div>
+  </div>
+
+  <h2>Website Me Kya Dikhega</h2>
+  <p class="sub">Asal website me ye sab aapke hisaab se lagega.</p>
+  <div class="feat">
+    <div><b>Saare courses ek jagah</b><span>MHT-CET, JEE, NEET, NDA, board — sab course aur unki fees ek page par.</span></div>
+    <div><b>Batch timing</b><span>Har batch ka time table saaf-saaf dikhega.</span></div>
+    <div><b>WhatsApp enquiry</b><span>Student course dekh ke seedha WhatsApp par admission puchh lega.</span></div>
+    <div><b>Classroom ki photo</b><span>Class, teacher aur toppers ki photo yahan dikhegi.</span></div>
+  </div>
+
+  <h2>Classes Ki Jhalak</h2>
+  <p class="sub">Asal photo yahan lagegi (demo me rang wale card hain).</p>
+  <div class="photos">
+    <div class="photo p1">Classroom</div>
+    <div class="photo p2">Toppers</div>
+    <div class="photo p3">Study Material</div>
+  </div>
+
+  <h2>Admission / Contact</h2>
+  <div class="info">
+    <b>Coaching:</b> Katyayani Coaching Classes, Gadchiroli<br>
+    <b>Courses:</b> MHT-CET, JEE, NEET, NDA, 11th-12th Board<br>
+    <b>Admission enquiry:</b> WhatsApp par message karein<br>
+    <b>Pata:</b> Gadchiroli (poora pata asal website me lagega)
+  </div>
+
+  <footer>
+    Katyayani Coaching Classes — Gadchiroli<br>
+    Ye website demo hai. Asli fees, timing aur photo final website me lagegi.
+  </footer>
+
+</main>
+
+<div class="bottom-bar">
+  <a class="call-btn" href="tel:+919999999999">Call Karo</a>
+  <a class="wa-btn" href="https://wa.me/919999999999?text=Namaste!%20Mujhe%20admission%20ke%20baare%20me%20jaankari%20chahiye." target="_blank">WhatsApp Enquiry</a>
+</div>
+
+<script>
+  // YAHAN: asal coaching wala ka WhatsApp number daalo (91 ke saath)
+  var coachingNumber = "919999999999";
+  function enquire(course) {
+    var msg = "Namaste! Mujhe is course ke baare me jaankari chahiye:\n" + course + "\n(Website se enquiry kiya hai)";
+    window.open("https://wa.me/" + coachingNumber + "?text=" + encodeURIComponent(msg), "_blank");
+  }
+</script>
+
+</body>
+</html>
