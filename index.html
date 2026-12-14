@@ -2,167 +2,478 @@
 <html lang="hi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Katyayani Coaching Classes — Gadchiroli</title>
-<!-- ============================================================
-  DEMO WEBSITE: Katyayani Coaching Classes (KCC), Gadchiroli
-  Ye sample hai. Asal me client ke courses, fees, timing,
-  address aur phone number yahan lagega:
-  1) Coaching ka naam -> "Katyayani Coaching Classes"
-  2) Phone number      -> "919999999999" ki jagah asal number
-  3) Courses/fees      -> Courses wale hisse me
-============================================================ -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Katyayani Coaching Classes, Gadchiroli — MHT-CET, JEE, NEET, NDA</title>
+<meta name="description" content="Katyayani Coaching Classes (KCC), Gadchiroli — MHT-CET, JEE, NEET, NDA aur 11th-12th Board ki taiyari. Small batches, weekly tests, free demo class. WhatsApp par admission enquiry.">
+<meta name="theme-color" content="#111a33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111a33'/%3E%3Ctext x='32' y='40' font-family='Georgia,serif' font-size='19' font-weight='bold' fill='%23e0b467' text-anchor='middle'%3EKCC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Inter:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f2f5fb; color: #16233d; padding-bottom: 84px; }
-  .wrap { max-width: 560px; margin: 0 auto; padding: 0 16px; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  :root{
+    --ink:#111a33; --ink2:#070c18; --paper:#f8f5ee; --paper2:#ece6d8;
+    --gold:#e0b467; --gold2:#f5d99b; --saffron:#f59e0b;
+    --green:#22c55e; --text:#1a1f2e; --muted:#7b8194;
+  }
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--text);line-height:1.6;
+    overflow-x:hidden;padding-bottom:86px;-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--gold);color:var(--ink)}
+  img{max-width:100%;display:block}
+  h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:800;line-height:1.08;letter-spacing:-.01em}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
 
-  .hero { background: linear-gradient(160deg, #1d3a6e, #12284b 65%, #0c1d38); color: #eef3ff; text-align: center; padding: 34px 16px 30px; }
-  .logo { width: 72px; height: 72px; margin: 0 auto 12px; border-radius: 50%; background: #f59e0b; display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: 800; color: #12284b; }
-  .badge { display: inline-block; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.3); padding: 5px 12px; border-radius: 999px; font-size: 13px; margin-bottom: 12px; }
-  .hero h1 { font-size: 28px; line-height: 1.25; margin-bottom: 10px; }
-  .hero p { color: #c3d2ee; font-size: 16px; line-height: 1.5; margin-bottom: 20px; }
-  .btn { display: inline-block; padding: 13px 22px; border-radius: 999px; font-weight: 700; font-size: 16px; text-decoration: none; border: none; cursor: pointer; }
-  .btn-green { background: #22a35a; color: #fff; }
-  .btn-line { background: transparent; color: #eef3ff; border: 2px solid #f59e0b; }
-  .hero .btns { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+  .progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:95;
+    background:linear-gradient(90deg,var(--gold),var(--saffron));transform:scaleX(0);transform-origin:0 50%}
 
-  h2 { font-size: 22px; margin: 28px 0 6px; }
-  .sub { color: #67799c; font-size: 14px; margin-bottom: 14px; }
+  /* ---------- top bar ---------- */
+  .topbar{position:fixed;top:0;left:0;right:0;z-index:85;display:flex;align-items:center;justify-content:space-between;
+    padding:12px 16px;transition:background .35s ease,box-shadow .35s ease,padding .35s ease}
+  .topbar.solid{background:rgba(17,26,51,.94);backdrop-filter:blur(14px);box-shadow:0 12px 32px rgba(0,0,0,.3);padding:9px 16px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+  .mono{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:0 0 auto;
+    border:1px solid rgba(224,180,103,.65);background:rgba(224,180,103,.1);color:var(--gold);
+    font-family:'Playfair Display',Georgia,serif;font-size:15px;font-weight:800;letter-spacing:.04em}
+  .bname{font-family:'Playfair Display',Georgia,serif;font-size:15.5px;line-height:1.1}
+  .bname small{display:block;font-family:'Inter',sans-serif;font-size:8.5px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--gold);margin-top:3px;font-weight:700}
+  .mini-cta{text-decoration:none;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--ink);background:var(--gold);padding:9px 15px;border-radius:999px;white-space:nowrap;
+    box-shadow:0 8px 20px rgba(0,0,0,.25);transition:transform .25s ease}
+  .mini-cta:hover{transform:translateY(-2px)}
 
-  .courses { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .card { background: #fff; border-radius: 16px; padding: 16px 14px; box-shadow: 0 2px 10px rgba(18,40,75,.08); }
-  .card .tag { display: inline-block; background: #dce8ff; color: #1d3a6e; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; margin-bottom: 8px; }
-  .card h3 { font-size: 17px; margin-bottom: 4px; }
-  .card p { color: #67799c; font-size: 13px; margin-bottom: 10px; line-height: 1.4; }
-  .row { display: flex; align-items: center; justify-content: space-between; }
-  .fee { font-weight: 700; font-size: 14px; color: #12284b; }
-  .enq-btn { background: #22a35a; color: #fff; border: none; border-radius: 999px; padding: 8px 14px; font-weight: 700; font-size: 14px; cursor: pointer; }
+  /* ---------- hero ---------- */
+  .hero{position:relative;min-height:96vh;min-height:96svh;display:flex;align-items:flex-end;
+    padding:118px 0 78px;color:#fff;overflow:hidden;isolation:isolate;background:var(--ink)}
+  .hero-media{position:absolute;inset:0;z-index:-3}
+  .hero-media img{width:100%;height:100%;object-fit:cover;animation:ken 24s ease-in-out infinite alternate}
+  @keyframes ken{from{transform:scale(1) translateY(0)}to{transform:scale(1.1) translateY(-10px)}}
+  .hero-shade{position:absolute;inset:0;z-index:-2;
+    background:linear-gradient(180deg,rgba(10,14,26,.62) 0%,rgba(10,14,26,.22) 30%,rgba(10,14,26,.88) 76%,var(--ink2) 100%)}
+  .glow{position:absolute;border-radius:50%;filter:blur(80px);z-index:-1;pointer-events:none}
+  .g1{width:340px;height:340px;background:rgba(224,180,103,.28);top:-100px;right:-100px;animation:floaty 9s ease-in-out infinite}
+  .g2{width:280px;height:280px;background:rgba(245,158,11,.16);bottom:30px;left:-110px;animation:floaty 12s ease-in-out infinite reverse}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+  .hero-inner{position:relative;width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
 
-  .feat { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .feat div { background: #fff; border-radius: 16px; padding: 16px; box-shadow: 0 2px 10px rgba(18,40,75,.08); }
-  .feat b { display: block; margin-bottom: 4px; }
-  .feat span { color: #67799c; font-size: 13px; line-height: 1.4; }
+  .open-pill{display:inline-flex;align-items:center;gap:9px;background:rgba(245,158,11,.12);color:var(--gold2);
+    border:1px solid rgba(224,180,103,.45);border-radius:999px;padding:8px 16px;font-size:10.5px;font-weight:800;
+    letter-spacing:.16em;text-transform:uppercase;backdrop-filter:blur(8px);margin-bottom:20px;
+    animation:rise .9s .05s both}
+  .open-pill i{width:7px;height:7px;border-radius:50%;background:var(--saffron);display:block;
+    box-shadow:0 0 0 0 rgba(245,158,11,.55);animation:pulse 1.8s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(245,158,11,.55)}70%{box-shadow:0 0 0 12px rgba(245,158,11,0)}100%{box-shadow:0 0 0 0 rgba(245,158,11,0)}}
 
-  .photos { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
-  .photo { border-radius: 16px; height: 92px; display: flex; align-items: flex-end; padding: 10px; color: #fff; font-weight: 700; font-size: 14px; }
-  .p1 { background: linear-gradient(150deg, #2b55a3, #17325f); }
-  .p2 { background: linear-gradient(150deg, #f59e0b, #c96a00); }
-  .p3 { background: linear-gradient(150deg, #3d6bc2, #1d3a6e); }
+  .kicker{display:flex;align-items:center;gap:12px;font-size:10.5px;font-weight:700;letter-spacing:.3em;
+    text-transform:uppercase;color:var(--gold);margin-bottom:16px;animation:rise .9s .15s both}
+  .kicker::before{content:"";width:40px;height:1px;background:var(--gold);display:block}
+  .hero h1{font-size:clamp(46px,13.4vw,82px);text-shadow:0 4px 34px rgba(0,0,0,.4);animation:rise .9s .25s both}
+  .hero h1 em{font-style:italic;color:var(--gold);font-weight:600}
+  .hindi{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(17px,4.7vw,22px);color:rgba(255,255,255,.92);
+    margin-top:14px;animation:rise .9s .35s both}
+  .lead{max-width:540px;margin-top:14px;color:rgba(255,255,255,.76);font-size:15px;line-height:1.7;animation:rise .9s .45s both}
+  .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;animation:rise .9s .55s both}
+  .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:14px 24px;border-radius:999px;font-weight:800;font-size:14.5px;text-decoration:none;
+    transition:transform .25s ease,box-shadow .25s ease}
+  .btn:hover{transform:translateY(-3px)}
+  .btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#231703;
+    box-shadow:0 14px 34px rgba(224,180,103,.32)}
+  .btn-gold::after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;transform:skewX(-20deg);
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);animation:shine 3.4s infinite}
+  @keyframes shine{0%{left:-80%}45%{left:130%}100%{left:130%}}
+  .btn-ghost{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.34);color:#fff;backdrop-filter:blur(8px)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;animation:rise .9s .65s both}
+  .chip{font-size:11.5px;font-weight:600;color:rgba(255,255,255,.9);padding:8px 14px;border-radius:999px;
+    border:1px solid rgba(224,180,103,.35);background:rgba(255,255,255,.06);backdrop-filter:blur(8px)}
+  @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+  .scroll-hint{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);width:26px;height:44px;
+    border:1px solid rgba(255,255,255,.32);border-radius:999px;display:grid;place-items:center;text-decoration:none}
+  .scroll-hint span{width:3px;height:9px;border-radius:2px;background:var(--gold);animation:drop 1.8s ease-in-out infinite}
+  @keyframes drop{0%{transform:translateY(-7px);opacity:0}35%{opacity:1}100%{transform:translateY(8px);opacity:0}}
 
-  .info { background: #12284b; color: #c3d2ee; border-radius: 16px; padding: 18px; line-height: 1.7; font-size: 15px; }
-  .info b { color: #fff; }
+  /* ---------- ticker ---------- */
+  .ticker{background:linear-gradient(90deg,var(--saffron),var(--gold2),var(--saffron));color:#2b1b03;
+    overflow:hidden;white-space:nowrap;padding:11px 0;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+  .ticker-track{display:inline-block;animation:tick 32s linear infinite}
+  @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
-  footer { text-align: center; color: #67799c; font-size: 13px; padding: 24px 0 6px; line-height: 1.6; }
+  /* ---------- stats ---------- */
+  .stats-band{position:relative;z-index:5;margin-top:-54px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--ink);border-radius:22px;
+    overflow:hidden;box-shadow:0 22px 60px rgba(10,14,26,.28);border:1px solid rgba(224,180,103,.22)}
+  .stat{padding:21px 16px;text-align:center;background:rgba(255,255,255,.02)}
+  .snum{font-family:'Playfair Display',Georgia,serif;font-size:clamp(28px,7.2vw,38px);color:var(--gold);line-height:1;font-weight:800}
+  .snum b{font-size:.6em;vertical-align:2px;font-family:'Inter',sans-serif;font-weight:800}
+  .slabel{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-top:8px}
 
-  .bottom-bar { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid #d9e3f5; padding: 10px 14px; display: flex; gap: 10px; }
-  .bottom-bar a { flex: 1; text-align: center; padding: 13px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 16px; }
-  .call-btn { background: #f2f5fb; color: #12284b; border: 2px solid #12284b; }
-  .wa-btn { background: #22a35a; color: #fff; }
+  /* ---------- sections ---------- */
+  section{padding:58px 0}
+  .eyebrow{font-size:11px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--saffron);
+    margin-bottom:12px;display:flex;align-items:center;gap:10px}
+  .eyebrow::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(245,158,11,.35),transparent)}
+  h2{font-size:clamp(30px,8.6vw,46px);margin-bottom:10px}
+  .sub{color:var(--muted);font-size:14.5px;max-width:600px}
+  .band{background:var(--ink);color:#fff}
+  .band h2{color:#fff}.band .sub{color:rgba(255,255,255,.6)}
+  .band .eyebrow{color:var(--gold)}
+  .band .eyebrow::after{background:linear-gradient(90deg,rgba(224,180,103,.4),transparent)}
+  .band.paper2{background:var(--paper2);color:var(--text)}
+  .band.paper2 h2{color:var(--text)}.band.paper2 .sub{color:var(--muted)}
+
+  /* ---------- courses ---------- */
+  .courses{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+  .course{background:#fff;border-radius:18px;padding:18px 16px;box-shadow:0 10px 28px rgba(17,26,51,.07);
+    display:flex;flex-direction:column;position:relative;overflow:hidden;transition:transform .3s ease,box-shadow .3s ease;
+    border:1px solid rgba(17,26,51,.05)}
+  .course::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--saffron))}
+  .course:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(17,26,51,.14)}
+  .cno{font-family:'Playfair Display',Georgia,serif;font-size:20px;color:rgba(245,158,11,.55);font-weight:800;line-height:1}
+  .course h3{font-size:20px;margin:9px 0 4px}
+  .course p{font-size:12.5px;color:var(--muted);line-height:1.5;flex:1}
+  .course a{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:10.5px;font-weight:800;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+  .course a::after{content:"→";font-size:14px;transition:transform .25s ease;color:var(--saffron)}
+  .course:hover a::after{transform:translateX(4px)}
+  .foot-note{margin-top:16px;background:rgba(245,158,11,.1);border:1px dashed rgba(245,158,11,.45);
+    border-radius:14px;padding:14px 16px;font-size:12.5px;color:#6b4a12;line-height:1.6}
+
+  /* ---------- method ---------- */
+  .steps{display:grid;gap:0;margin-top:30px;position:relative}
+  .step{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:0 0 26px}
+  .step .dot{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;
+    border:1px solid rgba(224,180,103,.5);background:rgba(224,180,103,.08);color:var(--gold);
+    font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:15px;position:relative;z-index:2}
+  .step .line{position:absolute;left:21px;top:44px;bottom:0;width:1px;background:linear-gradient(180deg,rgba(224,180,103,.5),rgba(224,180,103,.05))}
+  .step:last-child .line{display:none}
+  .step h3{font-size:19px;color:#fff;margin-bottom:4px}
+  .step p{font-size:13px;color:rgba(255,255,255,.62);line-height:1.6}
+
+  /* ---------- gallery ---------- */
+  .gallery{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:138px;gap:10px;margin-top:26px}
+  .gallery figure{position:relative;overflow:hidden;border-radius:16px;cursor:pointer;background:#ddd}
+  .gallery figure:first-child{grid-row:span 2}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.3,1)}
+  .gallery figure:hover img{transform:scale(1.08)}
+  .gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 11px;font-size:11.5px;font-weight:600;
+    color:#fff;background:linear-gradient(180deg,transparent,rgba(0,0,0,.72))}
+
+  /* ---------- reviews ---------- */
+  .reviews{display:grid;gap:12px;margin-top:24px}
+  .review{background:#fff;border-radius:18px;padding:20px;box-shadow:0 12px 30px rgba(17,26,51,.07)}
+  .review .stars{color:#d9a12b;letter-spacing:3px;font-size:13px;margin-bottom:8px}
+  .review p{font-size:14px;line-height:1.65}
+  .review small{display:block;margin-top:10px;color:var(--muted);font-size:11.5px}
+
+  /* ---------- contact ---------- */
+  .contact-card{background:linear-gradient(160deg,#16203c,var(--ink2));color:#fff;border-radius:22px;
+    padding:24px;margin-top:20px;box-shadow:0 24px 60px rgba(10,14,26,.3);border:1px solid rgba(224,180,103,.2)}
+  .cline{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:13.5px}
+  .cline:last-child{border-bottom:0}
+  .cline .ico{width:34px;height:34px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;
+    background:rgba(224,180,103,.12);color:var(--gold);font-size:15px}
+  .cline b{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:2px}
+  .cline div{color:rgba(255,255,255,.84);line-height:1.55}
+  .demo-note{margin-top:14px;font-size:11px;color:rgba(255,255,255,.45);line-height:1.6}
+  .big-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .btn-line{background:transparent;border:1px solid rgba(17,26,51,.28);color:var(--ink)}
+  .btn-line:hover{background:rgba(17,26,51,.06)}
+
+  /* ---------- footer ---------- */
+  footer{padding:38px 18px 26px;text-align:center}
+  .credit{max-width:560px;margin:0 auto;color:var(--muted);font-size:12px;line-height:1.8}
+  .credit .mono{margin:0 auto 12px;border-color:rgba(245,158,11,.4);color:var(--saffron);background:rgba(245,158,11,.07)}
+  .credit b{color:var(--text)}
+  .credit a{color:#b45309;font-weight:700;text-decoration:none}
+
+  /* ---------- bottom bar ---------- */
+  .bottom-bar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:flex;gap:10px;
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);
+    backdrop-filter:blur(14px);border-top:1px solid rgba(17,26,51,.08)}
+  .bottom-bar a{flex:1;text-align:center;padding:14px;border-radius:999px;font-weight:800;font-size:14px;
+    text-decoration:none;transition:transform .2s ease}
+  .bottom-bar a:active{transform:scale(.97)}
+  .bb-call{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
+  .bb-wa{background:linear-gradient(135deg,#25d366,#128c4a);color:#fff;box-shadow:0 8px 22px rgba(18,140,74,.3)}
+
+  /* ---------- lightbox ---------- */
+  .lightbox{position:fixed;inset:0;z-index:100;background:rgba(5,8,14,.92);backdrop-filter:blur(10px);
+    display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .3s;padding:20px}
+  .lightbox.open{opacity:1;pointer-events:auto}
+  .lightbox img{max-width:94vw;max-height:82vh;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+  .lb-close{position:absolute;top:18px;right:18px;width:42px;height:42px;border-radius:50%;
+    border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font-size:18px;cursor:pointer}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(32px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.3,1)}
+  .reveal.in{opacity:1;transform:translateY(0)}
+  .d1{transition-delay:.09s}.d2{transition-delay:.18s}.d3{transition-delay:.27s}
+
+  @media(min-width:760px){
+    .hero{padding:130px 0 92px;min-height:90vh}
+    section{padding:74px 0}
+    .stats{grid-template-columns:repeat(4,1fr)}
+    .courses{grid-template-columns:repeat(3,1fr)}
+    .steps{grid-template-columns:repeat(4,1fr);gap:18px}
+    .step{grid-template-columns:1fr;gap:0}
+    .step .dot{margin-bottom:12px}
+    .step .line{left:44px;top:22px;bottom:auto;width:auto;height:1px;right:-18px;
+      background:linear-gradient(90deg,rgba(224,180,103,.5),rgba(224,180,103,.05))}
+    .gallery{grid-template-columns:repeat(3,1fr);grid-auto-rows:190px}
+    .reviews{grid-template-columns:repeat(3,1fr)}
+    .lead{font-size:16px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
 </style>
 </head>
 <body>
+<div class="progress" id="progress"></div>
 
-<header class="hero">
-  <div class="logo">KCC</div>
-  <div class="badge">MHT-CET | JEE | NEET | NDA | 11th-12th Board</div>
-  <h1>Katyayani Coaching Classes</h1>
-  <p>Gadchiroli me exam ki sahi taiyari.<br>Course chuno, seedha WhatsApp par admission ki jaankari lo.</p>
-  <div class="btns">
-    <a class="btn btn-green" href="https://wa.me/919999999999?text=Namaste!%20Mujhe%20admission%20ke%20baare%20me%20jaankari%20chahiye." target="_blank">WhatsApp Enquiry</a>
-    <a class="btn btn-line" href="#courses">Courses Dekho</a>
-  </div>
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top">
+    <span class="mono">KCC</span>
+    <span class="bname">Katyayani Classes<small>Gadchiroli</small></span>
+  </a>
+  <a class="mini-cta" href="https://wa.me/919343433511?text=Namaste!%20KCC%20me%20admission%20ke%20baare%20me%20jaankari%20chahiye." target="_blank" rel="noopener">Admission</a>
 </header>
 
-<main class="wrap">
-
-  <h2 id="courses">Hamare Courses</h2>
-  <p class="sub">Course par enquiry dabao — WhatsApp par message chala jayega.</p>
-
-  <div class="courses">
-    <div class="card">
-      <span class="tag">ENTRANCE EXAM</span>
-      <h3>MHT-CET</h3>
-      <p>Maharashtra engineering entrance ki taiyari</p>
-      <div class="row"><span class="fee">Fees: enquiry karein</span><button class="enq-btn" onclick="enquire('MHT-CET')">Enquiry</button></div>
+<section class="hero" id="top">
+  <div class="hero-media"><img src="photos/hero.jpg" alt="Katyayani Coaching Classes classroom"></div>
+  <div class="hero-shade"></div>
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <div class="hero-inner">
+    <div class="open-pill"><i></i> Admissions Open 2026&ndash;27</div>
+    <p class="kicker">MHT-CET &bull; JEE &bull; NEET &bull; NDA</p>
+    <h1>Sahi taiyari,<br><em>sahi disha.</em></h1>
+    <p class="hindi">मेहनत आपकी, दिशा हमारी</p>
+    <p class="lead">Gadchiroli me entrance exam ki serious taiyari — chhote batch, roz practice, har hafte test aur har student par alag dhyaan.</p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="https://wa.me/919343433511?text=Namaste!%20KCC%20me%20admission%20ke%20baare%20me%20jaankari%20chahiye.%20Course%20aur%20fees%20bata%20dijiye." target="_blank" rel="noopener">WhatsApp par Admission poochho</a>
+      <a class="btn btn-ghost" href="#courses">Courses dekho</a>
     </div>
-    <div class="card">
-      <span class="tag">ENTRANCE EXAM</span>
-      <h3>JEE</h3>
-      <p>Engineering ke liye national entrance ki taiyari</p>
-      <div class="row"><span class="fee">Fees: enquiry karein</span><button class="enq-btn" onclick="enquire('JEE')">Enquiry</button></div>
-    </div>
-    <div class="card">
-      <span class="tag">MEDICAL</span>
-      <h3>NEET</h3>
-      <p>Medical entrance ki taiyari</p>
-      <div class="row"><span class="fee">Fees: enquiry karein</span><button class="enq-btn" onclick="enquire('NEET')">Enquiry</button></div>
-    </div>
-    <div class="card">
-      <span class="tag">DEFENCE</span>
-      <h3>NDA</h3>
-      <p>Defence academy entrance ki taiyari</p>
-      <div class="row"><span class="fee">Fees: enquiry karein</span><button class="enq-btn" onclick="enquire('NDA')">Enquiry</button></div>
-    </div>
-    <div class="card">
-      <span class="tag">BOARD</span>
-      <h3>11th-12th Board</h3>
-      <p>Board exam ki taiyari aur guidance</p>
-      <div class="row"><span class="fee">Fees: enquiry karein</span><button class="enq-btn" onclick="enquire('11th-12th Board')">Enquiry</button></div>
-    </div>
-    <div class="card">
-      <span class="tag">GUIDANCE</span>
-      <h3>Padhai ka Plan</h3>
-      <p>Kis course me jaana hai, uske liye sahi guidance</p>
-      <div class="row"><span class="fee">Muft salah</span><button class="enq-btn" onclick="enquire('Course Guidance')">Enquiry</button></div>
+    <div class="chips">
+      <span class="chip">11th&ndash;12th Board</span>
+      <span class="chip">Small Batches</span>
+      <span class="chip">Weekly Tests</span>
+      <span class="chip">Free Demo Class</span>
     </div>
   </div>
+  <a class="scroll-hint" href="#about" aria-label="Neeche dekho"><span></span></a>
+</section>
 
-  <h2>Website Me Kya Dikhega</h2>
-  <p class="sub">Asal website me ye sab aapke hisaab se lagega.</p>
-  <div class="feat">
-    <div><b>Saare courses ek jagah</b><span>MHT-CET, JEE, NEET, NDA, board — sab course aur unki fees ek page par.</span></div>
-    <div><b>Batch timing</b><span>Har batch ka time table saaf-saaf dikhega.</span></div>
-    <div><b>WhatsApp enquiry</b><span>Student course dekh ke seedha WhatsApp par admission puchh lega.</span></div>
-    <div><b>Classroom ki photo</b><span>Class, teacher aur toppers ki photo yahan dikhegi.</span></div>
-  </div>
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
 
-  <h2>Classes Ki Jhalak</h2>
-  <p class="sub">Asal photo yahan lagegi (demo me rang wale card hain).</p>
-  <div class="photos">
-    <div class="photo p1">Classroom</div>
-    <div class="photo p2">Toppers</div>
-    <div class="photo p3">Study Material</div>
-  </div>
+<main>
+  <section class="stats-band" id="about">
+    <div class="wrap">
+      <div class="stats reveal">
+        <div class="stat"><div class="snum"><span class="num" data-to="6">0</span></div><div class="slabel">Courses</div></div>
+        <div class="stat"><div class="snum"><span class="num" data-to="3">0</span><b>&times;</b></div><div class="slabel">Batch Timings</div></div>
+        <div class="stat"><div class="snum"><span class="num" data-to="2">0</span><b>&times;</b></div><div class="slabel">Tests / Week</div></div>
+        <div class="stat"><div class="snum"><b>&#8377;</b><span class="num" data-to="0">0</span></div><div class="slabel">Demo Class Fees</div></div>
+      </div>
+    </div>
+  </section>
 
-  <h2>Admission / Contact</h2>
-  <div class="info">
-    <b>Coaching:</b> Katyayani Coaching Classes, Gadchiroli<br>
-    <b>Courses:</b> MHT-CET, JEE, NEET, NDA, 11th-12th Board<br>
-    <b>Admission enquiry:</b> WhatsApp par message karein<br>
-    <b>Pata:</b> Gadchiroli (poora pata asal website me lagega)
-  </div>
+  <section class="wrap" id="courses">
+    <p class="eyebrow reveal">COURSES</p>
+    <h2 class="reveal d1">Ek hi jagah, sahi taiyari</h2>
+    <p class="sub reveal d1">Har course ke saath concept classes, daily practice sheet aur weekly test. Course par tap karo — WhatsApp par seedha enquiry chali jayegi.</p>
+    <div class="courses">
+      <article class="course reveal">
+        <div class="cno">01</div>
+        <h3>MHT-CET</h3>
+        <p>PCM/PCB + CET pattern mock tests aur speed practice.</p>
+        <a href="https://wa.me/919343433511?text=Namaste!%20MHT-CET%20course%20ki%20jaankari%20chahiye." target="_blank" rel="noopener">Enquiry</a>
+      </article>
+      <article class="course reveal d1">
+        <div class="cno">02</div>
+        <h3>JEE Main</h3>
+        <p>Concept clear + problem solving, JEE level questions ke saath.</p>
+        <a href="https://wa.me/919343433511?text=Namaste!%20JEE%20course%20ki%20jaankari%20chahiye." target="_blank" rel="noopener">Enquiry</a>
+      </article>
+      <article class="course reveal d1">
+        <div class="cno">03</div>
+        <h3>NEET</h3>
+        <p>PCB + NCERT line-by-line, biology par extra focus.</p>
+        <a href="https://wa.me/919343433511?text=Namaste!%20NEET%20course%20ki%20jaankari%20chahiye." target="_blank" rel="noopener">Enquiry</a>
+      </article>
+      <article class="course reveal d2">
+        <div class="cno">04</div>
+        <h3>NDA</h3>
+        <p>Written exam ki taiyari + SSB guidance ka plan.</p>
+        <a href="https://wa.me/919343433511?text=Namaste!%20NDA%20course%20ki%20jaankari%20chahiye." target="_blank" rel="noopener">Enquiry</a>
+      </article>
+      <article class="course reveal d2">
+        <div class="cno">05</div>
+        <h3>11th&ndash;12th Board</h3>
+        <p>State board PCM/PCB — theory, numericals aur paper pattern.</p>
+        <a href="https://wa.me/919343433511?text=Namaste!%2011th-12th%20Board%20classes%20ki%20jaankari%20chahiye." target="_blank" rel="noopener">Enquiry</a>
+      </article>
+      <article class="course reveal d3">
+        <div class="cno">06</div>
+        <h3>Foundation 8th&ndash;10th</h3>
+        <p>Base strong karo — aage entrance exam aasan lagega.</p>
+        <a href="https://wa.me/919343433511?text=Namaste!%20Foundation%20(8th-10th)%20classes%20ki%20jaankari%20chahiye." target="_blank" rel="noopener">Enquiry</a>
+      </article>
+    </div>
+    <div class="foot-note reveal d2">Fees, batch timing aur scholarship test ki jaankari WhatsApp par. Ek free demo class le lo — pasand aaye tab admission lo.</div>
+  </section>
 
-  <footer>
-    Katyayani Coaching Classes — Gadchiroli<br>
-    Ye website demo hai. Asli fees, timing aur photo final website me lagegi.
-  </footer>
+  <section class="band dark">
+    <div class="wrap">
+      <p class="eyebrow reveal">TEACHING METHOD</p>
+      <h2 class="reveal d1">Kaise padhate hain</h2>
+      <p class="sub reveal d1">Sirf lecture nahi — har din ka plan, har hafte ka test.</p>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="dot">01</div><div class="line"></div>
+          <div><h3>Concept class</h3><p>Har topic board par basics se shuru, doubt turant clear.</p></div>
+        </div>
+        <div class="step reveal d1">
+          <div class="dot">02</div><div class="line"></div>
+          <div><h3>Daily practice</h3><p>Class ke baad practice sheet — agle din check hoti hai.</p></div>
+        </div>
+        <div class="step reveal d1">
+          <div class="dot">03</div><div class="line"></div>
+          <div><h3>Weekly test</h3><p>Har hafte test + paper discussion, galtiyan samajh me aayein.</p></div>
+        </div>
+        <div class="step reveal d2">
+          <div class="dot">04</div><div class="line"></div>
+          <div><h3>Parent update</h3><p>Mahine me ek baar parents ko progress ki seedhi jaankari.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <section class="band paper2">
+    <div class="wrap">
+      <p class="eyebrow reveal">GALLERY</p>
+      <h2 class="reveal d1">Classes ki jhalak</h2>
+      <p class="sub reveal d1">Photo tap karo — poori screen par khulegi.</p>
+      <div class="gallery">
+        <figure class="reveal"><img src="photos/hero.jpg" alt="Classroom" loading="lazy"><figcaption>Classroom</figcaption></figure>
+        <figure class="reveal d1"><img src="photos/teach.jpg" alt="Teaching" loading="lazy"><figcaption>Concept class</figcaption></figure>
+        <figure class="reveal d1"><img src="photos/library.jpg" alt="Study" loading="lazy"><figcaption>Study room</figcaption></figure>
+        <figure class="reveal d2"><img src="photos/students.jpg" alt="Students" loading="lazy"><figcaption>Focused students</figcaption></figure>
+        <figure class="reveal d2"><img src="photos/board.jpg" alt="Blackboard" loading="lazy"><figcaption>Doubt solving</figcaption></figure>
+        <figure class="reveal d3"><img src="photos/tutoring.jpg" alt="One to one" loading="lazy"><figcaption>Extra guidance</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <p class="eyebrow reveal">REVIEWS</p>
+    <h2 class="reveal d1">Students kya kehte hain</h2>
+    <p class="sub reveal d1">Demo reviews hain — asal website par aapke students ke review lagenge.</p>
+    <div class="reviews">
+      <div class="review reveal">
+        <div class="stars">★★★★★</div>
+        <p>&ldquo;Physics mujhe sabse mushkil lagta tha. Yahan basics se samjhaya, ab numericals khud solve karta hu.&rdquo;</p>
+        <small>&mdash; 12th student, Gadchiroli</small>
+      </div>
+      <div class="review reveal d1">
+        <div class="stars">★★★★★</div>
+        <p>&ldquo;Bete ka weekly test aur monthly report milta hai. Kahan kam hai, saaf pata chalta hai.&rdquo;</p>
+        <small>&mdash; Parent, Gadchiroli</small>
+      </div>
+      <div class="review reveal d2">
+        <div class="stars">★★★★★</div>
+        <p>&ldquo;Batch chhota hai, isliye sir har student ko alag se poochhte hain. Doubt agle din tak nahi rukta.&rdquo;</p>
+        <small>&mdash; NEET student, Armori</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="contact">
+    <p class="eyebrow reveal">CONTACT</p>
+    <h2 class="reveal d1">Admission ke liye baat karo</h2>
+    <div class="contact-card reveal d1">
+      <div class="cline"><div class="ico">&#128205;</div><div><b>Pata</b>Katyayani Coaching Classes, Gadchiroli, Maharashtra<br><span style="font-size:11px;opacity:.55">(poora pata asal website par lagega)</span></div></div>
+      <div class="cline"><div class="ico">&#128337;</div><div><b>Samay</b>Somvaar&ndash;Shanivaar &bull; 7:00 AM &ndash; 8:00 PM</div></div>
+      <div class="cline"><div class="ico">&#128222;</div><div><b>Phone</b>93434 33511</div></div>
+      <div class="cline"><div class="ico">&#128172;</div><div><b>WhatsApp</b>93434 33511</div></div>
+      <div class="demo-note">Ye demo number hai. Asal website par coaching ka apna number, pata aur batch timing lagega.</div>
+    </div>
+    <div class="big-cta reveal d2">
+      <a class="btn btn-gold" href="https://wa.me/919343433511?text=Namaste!%20KCC%20me%20admission%20ke%20baare%20me%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp par message karo</a>
+      <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=Katyayani+Coaching+Classes+Gadchiroli" target="_blank" rel="noopener">Google Maps par dekho</a>
+    </div>
+  </section>
 </main>
 
+<footer>
+  <div class="credit">
+    <span class="mono">AW</span>
+    <p><b>Katyayani Coaching Classes</b> &mdash; Gadchiroli<br>
+    Ye website demo hai. Asal fees, timing, photos aur number client ke lagenge.<br>
+    Demo by <a href="https://www.instagram.com/apnawebsitewala/" target="_blank" rel="noopener">@apnawebsitewala</a></p>
+  </div>
+</footer>
+
 <div class="bottom-bar">
-  <a class="call-btn" href="tel:+919999999999">Call Karo</a>
-  <a class="wa-btn" href="https://wa.me/919999999999?text=Namaste!%20Mujhe%20admission%20ke%20baare%20me%20jaankari%20chahiye." target="_blank">WhatsApp Enquiry</a>
+  <a class="bb-call" href="tel:+919343433511">&#128222; Call</a>
+  <a class="bb-wa" href="https://wa.me/919343433511?text=Namaste!%20KCC%20me%20admission%20ke%20baare%20me%20jaankari%20chahiye." target="_blank" rel="noopener">&#128172; WhatsApp</a>
+</div>
+
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" aria-label="Band karo">&#10005;</button>
+  <img id="lbImg" alt="">
 </div>
 
 <script>
-  // YAHAN: asal coaching wala ka WhatsApp number daalo (91 ke saath)
-  var coachingNumber = "919999999999";
-  function enquire(course) {
-    var msg = "Namaste! Mujhe is course ke baare me jaankari chahiye:\n" + course + "\n(Website se enquiry kiya hai)";
-    window.open("https://wa.me/" + coachingNumber + "?text=" + encodeURIComponent(msg), "_blank");
-  }
-</script>
+(function(){
+  var words = "ADMISSIONS OPEN 2026-27 &nbsp;&bull;&nbsp; MHT-CET &nbsp;&bull;&nbsp; JEE &nbsp;&bull;&nbsp; NEET &nbsp;&bull;&nbsp; NDA &nbsp;&bull;&nbsp; 11TH-12TH BOARD &nbsp;&bull;&nbsp; FREE DEMO CLASS &nbsp;&bull;&nbsp; ";
+  var track = document.getElementById('ticker');
+  if (track) track.innerHTML = words + words + words + words;
 
+  var bar = document.getElementById('progress');
+  var topbar = document.getElementById('topbar');
+  function y(){ return window.pageYOffset || document.documentElement.scrollTop || 0; }
+  function onScroll(){
+    var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+    if (bar) bar.style.transform = 'scaleX(' + (max > 0 ? y() / max : 0) + ')';
+    if (topbar) topbar.classList.toggle('solid', y() > 420);
+  }
+  document.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.14});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  var co = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if (!e.isIntersecting) return;
+      var el = e.target, to = parseInt(el.getAttribute('data-to') || '0', 10), t0 = null;
+      function step(ts){
+        if (!t0) t0 = ts;
+        var k = Math.min(1, (ts - t0) / 1400);
+        el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3)));
+        if (k < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+      co.unobserve(el);
+    });
+  }, {threshold:.5});
+  document.querySelectorAll('.num').forEach(function(el){ co.observe(el); });
+
+  var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg');
+  document.querySelectorAll('.gallery figure').forEach(function(f){
+    f.addEventListener('click', function(){
+      var im = f.querySelector('img'); if (!im) return;
+      lbImg.src = im.getAttribute('src');
+      lb.classList.add('open');
+    });
+  });
+  if (lb) lb.addEventListener('click', function(){ lb.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && lb) lb.classList.remove('open'); });
+})();
+</script>
 </body>
 </html>
